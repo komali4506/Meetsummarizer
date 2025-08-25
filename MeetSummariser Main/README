@@ -1,1 +1,42 @@
+# 📌 Meet Summarizer
+
+Meet Summarizer is an AI-powered web application that **records meetings, transcribes conversations, and generates concise summaries**. It automates note-taking, saves time, and ensures important points are never missed.
+
+---
+
+## 🚀 Features
+- ✅ Google Meet link creation with Calendar API  
+- ✅ Automatic audio extraction from meetings  
+- ✅ Speech-to-text transcription using Whisper AI  
+- ✅ AI-based text summarization with HuggingFace Transformers  
+- ✅ Professional PDF generation using ReportLab  
+- ✅ Easy download of transcripts and summaries  
+
+---
+
+## 🔄 Workflow
+1. **Meeting Creation** → Generate Google Meet link with Google Calendar API.  
+2. **Audio Extraction** → Extract audio track using FFmpeg.  
+3. **Transcription** → Convert speech to text with Whisper AI.  
+4. **AI Summarization** → Summarize text using HuggingFace Transformers.  
+5. **PDF Generation** → Format and export summaries with ReportLab.  
+6. **Download** → Users download complete transcript & summary.  
+
+---
+
+## 🛠 Tech Stack
+- **Backend**: Python, Flask  
+- **APIs & Tools**: Google Calendar API, OAuth 2.0, FFmpeg  
+- **AI Models**: Whisper (ASR), HuggingFace Transformers (Summarization)  
+- **PDF Generation**: ReportLab  
+- **Frontend**: HTML, CSS, JavaScript  
+
+---
+
+## ⚙️ Installation
+
+1. Clone the repository:  
+   ```bash
+   git clone https://github.com/yourusername/meet-summarizer.git
+   cd meet-summarizer
 
